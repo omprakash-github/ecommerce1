@@ -21,12 +21,12 @@ class AppServiceProvider extends ServiceProvider
      * Bootstrap any application services.
      */
     public function boot(): void
-    {
-        $categories=Category::all();
+     {
+         $categories=Category::all();
         $cart=Cart::all();
-        View::Share([
-            'categories'=>$categories,
-            'cart'=>$cart,
-        ]);
+         View::Share([
+             'categories'=>$categories,
+          'cart'=>$cart,
+     ]);
     }
 }
